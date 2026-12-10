@@ -1,0 +1,358 @@
+
+/* ==========================================
+   ESTILOS DE LA PÁGINA PROCEDER LA COMPRA
+   ========================================== */
+
+/* CONTENEDOR PRINCIPAL */
+.compra-main {
+    width: 100%;
+    background-color: var(--marfil);
+    padding-top: 1rem;
+    padding-bottom: 3rem;
+}
+
+.compra-main .container {
+    max-width: 1200px;
+}
+
+/* TÍTULO */
+.compra-titulo h1 {
+    color: var(--verde-bosque);
+    font-family: 'Playfair Display', serif;
+    font-weight: 500;
+    margin-bottom: 0.5rem;
+}
+
+.compra-titulo p {
+    font-size: 14px;
+}
+
+/* INDICADOR DE PASOS */
+.compra-pasos {
+    background-color: #fff;
+    border-radius: 12px;
+    padding: 1.3rem 1rem;
+    border: 1px solid var(--beige-arena);
+}
+
+.compra-pasos .col hr {
+    border: 0;
+    border-top: 2px solid var(--beige-arena);
+    opacity: 1;
+}
+
+.compra-pasos .paso-completado,
+.compra-pasos .paso-activo,
+.compra-pasos .paso-pendiente {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 13px;
+}
+
+.compra-pasos .paso-completado {
+    color: var(--verde-bosque);
+}
+
+.compra-pasos .paso-completado i {
+    font-size: 21px;
+}
+
+.compra-pasos .paso-activo {
+    color: var(--verde-bosque);
+}
+
+.compra-pasos .paso-activo .badge {
+    background-color: var(--verde-bosque);
+    color: white;
+    width: 25px;
+    height: 25px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.compra-pasos .paso-pendiente {
+    color: #888;
+}
+
+.compra-pasos .paso-pendiente .badge {
+    background-color: #d8d8d8;
+    color: #555;
+    width: 25px;
+    height: 25px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* TARJETAS GENERALES */
+.compra-card {
+    border: 1px solid #e5ded3;
+    border-radius: 12px;
+    background-color: #fff;
+    box-shadow: 0 3px 12px rgba(41, 43, 39, 0.04);
+}
+
+.compra-card > .card-body {
+    padding: 1.5rem;
+}
+
+.compra-card h2 {
+    color: var(--verde-bosque);
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+}
+
+.compra-card p.text-secondary {
+    font-size: 13px;
+}
+
+/* CAMPOS DEL FORMULARIO */
+.compra-main .form-label {
+    color: var(--carbon);
+    font-size: 13px;
+    font-weight: 500;
+    margin-bottom: 0.45rem;
+}
+
+.compra-main .form-control,
+.compra-main .form-select {
+    min-height: 43px;
+    border: 1px solid #d8d4cc;
+    border-radius: 7px;
+    font-size: 13px;
+    background-color: #fff;
+}
+
+.compra-main .form-control:focus,
+.compra-main .form-select:focus {
+    border-color: var(--verde-bosque);
+    box-shadow: 0 0 0 0.2rem rgba(24, 61, 48, 0.12);
+}
+
+.compra-main .form-control::placeholder {
+    color: #aaa;
+    font-size: 12px;
+}
+
+.compra-main hr {
+    border-color: #e5ded3;
+    opacity: 1;
+    margin-top: 1.5rem;
+    margin-bottom: 1.5rem;
+}
+
+/* MÉTODOS DE PAGO */
+.metodo-pago {
+    border: 1px solid #e5ded3;
+    border-radius: 9px;
+    transition: border-color 0.2s, background-color 0.2s;
+}
+
+.metodo-pago:hover {
+    border-color: var(--dorado-suave);
+    background-color: #fcfaf6;
+}
+
+.metodo-pago .card-body {
+    padding: 1rem;
+}
+
+.metodo-pago .form-check {
+    display: flex;
+    align-items: center;
+    gap: 0.4rem;
+}
+
+.metodo-pago .form-check-input {
+    margin-top: 0;
+    cursor: pointer;
+}
+
+.metodo-pago .form-check-input:checked {
+    background-color: var(--verde-bosque);
+    border-color: var(--verde-bosque);
+}
+
+.metodo-pago .form-check-label {
+    cursor: pointer;
+    font-size: 13px;
+}
+
+.metodo-pago .form-check-label i {
+    color: var(--verde-bosque);
+    font-size: 18px;
+    margin-right: 0.2rem;
+}
+
+.metodo-pago small {
+    display: block;
+    margin-top: 0.7rem;
+    margin-left: 1.6rem;
+    font-size: 11px;
+}
+
+/* RESUMEN DEL PEDIDO */
+.resumen-card {
+    position: sticky;
+    top: 20px;
+}
+
+.resumen-card #nombreProducto {
+    color: var(--carbon);
+    font-size: 12px;
+}
+
+.resumen-card #detalleProducto {
+    font-size: 11px;
+    margin-top: 0.3rem;
+}
+
+.resumen-card #cantidadProducto {
+    display: inline-block;
+    margin-top: 0.3rem;
+    color: #777;
+    font-size: 11px;
+}
+
+.resumen-card #precioProducto {
+    font-size: 12px;
+}
+
+.resumen-card #subtotal,
+.resumen-card #envio,
+.resumen-card #descuento {
+    font-size: 13px;
+}
+
+.resumen-card #total {
+    color: var(--verde-bosque);
+    font-weight: 700;
+}
+
+.resumen-card img {
+    width: 75px;
+    height: 75px;
+    object-fit: cover;
+}
+
+.resumen-card .text-secondary {
+    font-size: 11px;
+}
+
+/* BOTÓN CONTINUAR */
+#continuarCompra {
+    background-color: var(--verde-bosque);
+    border-color: var(--verde-bosque);
+    color: #fff;
+    border-radius: 7px;
+    padding: 0.8rem;
+    font-size: 13px;
+    font-weight: 500;
+    transition: background-color 0.2s;
+}
+
+#continuarCompra:hover {
+    background-color: #245541;
+    border-color: #245541;
+}
+
+#continuarCompra i {
+    margin-left: 0.4rem;
+}
+
+/* AVISO DE SEGURIDAD */
+.aviso-seguridad {
+    padding: 1rem;
+    background-color: #f5f7f3;
+    border-radius: 8px;
+}
+
+.aviso-seguridad > i {
+    color: var(--verde-bosque);
+    font-size: 20px;
+    vertical-align: middle;
+    margin-right: 0.3rem;
+}
+
+.aviso-seguridad strong {
+    color: var(--verde-bosque);
+    font-size: 12px;
+}
+
+.aviso-seguridad p {
+    margin-top: 0.4rem;
+}
+
+/* ENLACE VOLVER AL CARRITO */
+#volverCarrito {
+    color: var(--verde-bosque);
+    font-size: 12px;
+    font-weight: 500;
+}
+
+#volverCarrito:hover {
+    color: var(--dorado-suave);
+}
+
+/* ALERTAS */
+#alertaCorrecta .alert {
+    font-size: 13px;
+    border-radius: 7px;
+}
+
+/* ==========================================
+   RESPONSIVIDAD TABLET
+   ========================================== */
+@media (max-width: 991px) {
+    .resumen-card {
+        position: static;
+    }
+
+    .compra-card > .card-body {
+        padding: 1.25rem;
+    }
+}
+
+/* ==========================================
+   RESPONSIVIDAD CELULAR
+   ========================================== */
+@media (max-width: 600px) {
+    .compra-main {
+        padding-top: 0.5rem;
+    }
+
+    .compra-titulo h1 {
+        font-size: 23px;
+    }
+
+    .compra-pasos {
+        padding: 1rem 0.5rem;
+    }
+
+    .compra-pasos .paso-completado,
+    .compra-pasos .paso-activo,
+    .compra-pasos .paso-pendiente {
+        flex-direction: column;
+        gap: 0.3rem;
+        font-size: 10px;
+    }
+
+    .compra-pasos .col hr {
+        margin: 0;
+    }
+
+    .compra-card > .card-body {
+        padding: 1rem;
+    }
+
+    .metodo-pago .card-body {
+        padding: 0.85rem;
+    }
+
+    .resumen-card img {
+        width: 65px;
+        height: 65px;
+    }
+}

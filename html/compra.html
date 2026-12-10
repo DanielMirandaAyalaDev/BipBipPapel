@@ -1,396 +1,355 @@
+
 <!DOCTYPE html>
 <html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Bip Bip Papel</title>
+    <title>Finalizar compra | Bip Bip Papel</title>
 
-
-        <!-- Bootstrap 5.3 -->
+    <!-- Bootstrap 5.3 -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
 
-
-    <!-- Iconos para los formulario de compra, footer (redes sociales, apps, etc) -->
+    <!-- Iconos -->
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@3.19.0/dist/tabler-icons.min.css">
-    <link rel="stylesheet" href="../styles.css">
-</head>
-<body>
-    <header>Envíos a todo México &nbsp;|&nbsp; Compra mínima de $500 MXN</header>
 
+    <!-- Estilos generales -->
+    <link rel="stylesheet" href="../styles.css">
+
+    <!-- Estilos exclusivos de compra -->
+    <link rel="stylesheet" href="../css/compra.css">
+</head>
+
+<body>
+
+    <!-- ENCABEZADO -->
+    <header>
+        Envíos a todo México &nbsp;|&nbsp; Compra mínima de $500 MXN
+    </header>
+
+    <!-- NAVEGACIÓN -->
     <nav>
-        <a href="#" id="logo_name">
-            <img src="../assets/img/logotipos/logo_transparente.png" alt="Logo Bip Bip Papel" width="100">
+        <a href="../index.html" id="logo_name">
+            <img src="../assets/img/logotipos/logo_transparente.png"
+                 alt="Logo Bip Bip Papel" width="100">
         </a>
 
         <ul id="navegacion">
-            <li><a href="#">Inicio</a></li>
-            <li><a href="#">Tienda</a></li>
-            <li><a href="#">Nosotros</a></li>
-            <li><a href="#">Contacto</a></li>
+            <li><a href="../index.html">Inicio</a></li>
+            <li><a href="productos.html">Tienda</a></li>
+            <li><a href="acercade.html">Nosotros</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
         </ul>
 
         <div id="dibujitos">
-            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-search"><path stroke="none" d="M0 0h24v24H0z" fill="none" /><path d="M3 10a7 7 0 1 0 14 0a7 7 0 1 0 -14 0" /><path d="M21 21l-6 -6" /></svg>
-            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-user"><path stroke="none" d="M0 0h24v24H0z" fill="none" /><path d="M8 7a4 4 0 1 0 8 0a4 4 0 0 0 -8 0" /><path d="M6 21v-2a4 4 0 0 1 4 -4h4a4 4 0 0 1 4 4v2" /></svg>
-            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-bell"><path stroke="none" d="M0 0h24v24H0z" fill="none" /><path d="M10 5a2 2 0 1 1 4 0a7 7 0 0 1 4 6v3a4 4 0 0 0 2 3h-16a4 4 0 0 0 2 -3v-3a7 7 0 0 1 4 -6" /><path d="M9 17v1a3 3 0 0 0 6 0v-1" /></svg>
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+                 viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                 stroke-width="1" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M3 10a7 7 0 1 0 14 0a7 7 0 0 0 -14 0" />
+                <path d="M21 21l-6 -6" />
+            </svg>
+
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+                 viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                 stroke-width="1" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M8 7a4 4 0 1 0 8 0a4 4 0 0 0 -8 0" />
+                <path d="M6 21v-2a4 4 0 0 1 4 -4h4a4 4 0 0 1 4 4v2" />
+            </svg>
+
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+                 viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                 stroke-width="1" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M10 5a2 2 0 1 1 4 0a7 7 0 0 1 4 6v3a4 4 0 0 0 2 3h-16a4 4 0 0 0 2 -3v-3a7 7 0 0 1 4 -6" />
+                <path d="M9 17v1a3 3 0 0 0 6 0v-1" />
+            </svg>
         </div>
     </nav>
 
-    <main>
-        <!-- TÍTULO DE LA PÁGINA -->
+    <!-- CONTENIDO PRINCIPAL -->
+    <main class="compra-main">
+
         <div class="container py-4">
 
-            <h1 class="h4">Finaliza tu compra</h1>
-
-            <p class="text-secondary">
-                Ya casi estás listo. Completa tus datos para preparar tu pedido.
-            </p>
-
-            <!-- INDICADOR DE LOS PASOS DE COMPRA -->
-            <section class="mb-4">
-
-            <div class="row align-items-center text-center">
-
-                <!-- Paso 1: Carrito -->
-                <div class="col-auto">
-                    <i class="ti ti-circle-check"></i>
-                    <strong>Carrito</strong>
-                </div>
-
-                <!-- Línea de separación -->
-                <div class="col">
-                    <hr>
-                </div>
-
-                <!-- Paso 2: Entrega y pago -->
-                <div class="col-auto">
-                    <span class="badge rounded-pill text-bg-success">2</span>
-                    <strong>Entrega y pago</strong>
-                </div>
-
-                <!-- Línea de separación -->
-                <div class="col">
-                    <hr>
-                </div>
-
-                <!-- Paso 3: Confirmación -->
-                <div class="col-auto">
-                    <span class="badge rounded-pill bg-secondary">3</span>
-                    <span class="text-secondary">Confirmación</span>
-                </div>
-
+            <!-- TÍTULO -->
+            <div class="compra-titulo">
+                <h1 class="h3">Finaliza tu compra</h1>
+                <p class="text-secondary">
+                    Ya casi estás listo. Completa tus datos para preparar tu pedido.
+                </p>
             </div>
 
-        </section>
+            <!-- INDICADOR DE PASOS -->
+            <section class="compra-pasos mb-4">
+                <div class="row align-items-center text-center">
 
-        </div>
-
-         <!-- CONTENIDO PRINCIPAL DE LA COMPRA -->
-    <div class="container pb-4">
-
-        <div class="row g-4">
-
-            <!-- COLUMNA IZQUIERDA -->
-            <div class="col-12 col-lg-8">
-
-                <!-- FORMULARIO QUE CONTIENE LOS DATOS Y EL PAGO -->
-                <form id="formularioCompra" novalidate>
-
-                <!-- FORMULARIO DE DATOS DE ENTREGA -->
-                <section class="card mb-4">
-
-                    <div class="card-body">
-
-                        <h2 class="h5">Datos de entrega</h2>
-
-                        <p class="text-secondary">
-                            ¿Dónde te hacemos llegar tu pedido?
-                        </p>
-
-                        <!-- FORMULARIO -->
-                          <div id="alertaCorrecta"></div>
-                            <div class="row g-3">
-
-                                <!-- NOMBRE COMPLETO -->
-                                <div class="col-12 col-md-6">
-
-                                    <label for="nombrecompleto" class="form-label">
-                                        Nombre completo
-                                    </label>
-
-                                    <input
-                                        type="text"
-                                        class="form-control"
-                                        id="nombrecompleto"
-                                        name="nombrecompleto"
-                                        placeholder="Escribe tu nombre completo">
-
-                                    <!-- Aquí aparecerá el mensaje de validación -->
-                                    <!-- <div id="mensajeNombrecompleto" class="invalid-feedback"></div> -->
-
-                                </div>
-
-                                <!-- TELÉFONO -->
-                                <div class="col-12 col-md-6">
-
-                                    <label for="telefono" class="form-label">
-                                        Teléfono
-                                    </label>
-
-                                    <!-- Agrupa la lada y el número telefónico -->
-                                    <div class="input-group">
-
-                                       <!-- SELECCIÓN DE LADA -->
-                                        <select
-                                            class="form-select"
-                                            id="lada"
-                                            name="lada"
-                                            style="flex: 0 0 80px; width: 80px;">
-
-
-                                            <option value="+52" selected>+52</option>
-                                            <option value="+1">+1</option>
-                                            <option value="+34">+34</option>
-
-                                        </select>
-
-                                        <!-- Número telefónico -->
-                                        <input
-                                            type="tel"
-                                            class="form-control"
-                                            id="telefono"
-                                            name="telefono"
-                                            placeholder="10 dígitos">
-                                    </div>
-
-                                </div>
-
-                                <!-- CORREO ELECTRÓNICO -->
-                                <div class="col-12">
-
-                                    <label for="correo" class="form-label">
-                                        Correo electrónico
-                                    </label>
-
-                                    <input
-                                        type="email"
-                                        class="form-control"
-                                        id="correo"
-                                        name="correo"
-                                        placeholder="correo@ejemplo.com">
-                                </div>
-
-                                 <!-- DIRECCIÓN -->
-                                <div class="col-12 col-md-8">
-
-                                    <label for="direccion" class="form-label">
-                                        Calle y número 
-                                    </label>
-
-                                    <input
-                                        type="text"
-                                        class="form-control"
-                                        id="direccion"
-                                        name="direccion"
-                                        placeholder="Calle, número exterior e interior">
-                                </div>
-
-                                 <!-- CÓDIGO POSTAL -->
-                                <div class="col-12 col-md-4">
-
-                                    <label for="codigoPostal" class="form-label">
-                                        Código postal
-                                    </label>
-
-                                    <input
-                                        type="text"
-                                        class="form-control"
-                                        id="codigoPostal"
-                                        name="codigoPostal"
-                                        placeholder="C.P.">
-                                </div>
-
-                            </div>
-                            
-                        <hr>
-
-                         <!-- AVISO -->
-                        <small class="text-secondary">
-                            Los datos de entrega se utilizarán únicamente para gestionar tu pedido.
-                        </small>
-
+                    <div class="col-auto paso-completado">
+                        <i class="ti ti-circle-check"></i>
+                        <strong>Carrito</strong>
                     </div>
 
-                </section>
+                    <div class="col">
+                        <hr>
+                    </div>
 
-                <!-- SECCIÓN: MÉTODO DE PAGO -->
-                <section class="card mb-4">
+                    <div class="col-auto paso-activo">
+                        <span class="badge rounded-pill">2</span>
+                        <strong>Entrega y pago</strong>
+                    </div>
 
-                    <div class="card-body">
+                    <div class="col">
+                        <hr>
+                    </div>
 
-                    <!-- Título y descripción -->
-                    <h2 class="h5">Método de pago</h2>
+                    <div class="col-auto paso-pendiente">
+                        <span class="badge rounded-pill">3</span>
+                        <span>Confirmación</span>
+                    </div>
 
-                    <p class="text-secondary">
-                        Selecciona cómo deseas realizar tu pago.
-                    </p>
+                </div>
+            </section>
 
-                    <!-- OPCIONES DE PAGO -->
-                    <div class="row g-3">
+            <!-- FORMULARIO Y RESUMEN -->
+            <div class="row g-4">
 
-                        <!-- OPCIÓN 1: TARJETA -->
-                        <div class="col-12 col-md-4">
+                <!-- COLUMNA IZQUIERDA -->
+                <div class="col-12 col-lg-8">
 
-                            <div class="card h-100">
+                    <form id="formularioCompra" novalidate>
 
-                                <div class="card-body">
+                        <!-- DATOS DE ENTREGA -->
+                        <section class="card compra-card mb-4">
 
-                                    <div class="form-check">
+                            <div class="card-body">
 
-                                        <input
-                                            type="radio"
-                                            class="form-check-input"
-                                            id="tarjeta"
-                                            name="metodoPago"
-                                            value="tarjeta"
-                                            checked>
+                                <h2 class="h5">Datos de entrega</h2>
 
-                                        <label for="tarjeta" class="form-check-label">
+                                <p class="text-secondary">
+                                    ¿Dónde te hacemos llegar tu pedido?
+                                </p>
 
-                                            <i class="ti ti-credit-card"></i>
+                                <div id="alertaCorrecta"></div>
 
-                                            <strong>Tarjeta</strong>
+                                <div class="row g-3">
 
+                                    <div class="col-12 col-md-6">
+                                        <label for="nombrecompleto" class="form-label">
+                                            Nombre completo
                                         </label>
 
+                                        <input
+                                            type="text"
+                                            class="form-control"
+                                            id="nombrecompleto"
+                                            name="nombrecompleto"
+                                            placeholder="Escribe tu nombre completo">
                                     </div>
 
-                                    <small class="text-secondary">
-                                        Crédito o débito
-                                    </small>
+                                    <div class="col-12 col-md-6">
+                                        <label for="telefono" class="form-label">
+                                            Teléfono
+                                        </label>
+
+                                        <div class="input-group">
+
+                                            <select
+                                                class="form-select"
+                                                id="lada"
+                                                name="lada">
+
+                                                <option value="+52" selected>+52</option>
+                                                <option value="+1">+1</option>
+                                                <option value="+34">+34</option>
+
+                                            </select>
+
+                                            <input
+                                                type="tel"
+                                                class="form-control"
+                                                id="telefono"
+                                                name="telefono"
+                                                maxlength="10"
+                                                placeholder="10 dígitos">
+                                        </div>
+                                    </div>
+
+                                    <div class="col-12">
+                                        <label for="correo" class="form-label">
+                                            Correo electrónico
+                                        </label>
+
+                                        <input
+                                            type="email"
+                                            class="form-control"
+                                            id="correo"
+                                            name="correo"
+                                            placeholder="correo@ejemplo.com">
+                                    </div>
+
+                                    <div class="col-12 col-md-8">
+                                        <label for="direccion" class="form-label">
+                                            Calle y número
+                                        </label>
+
+                                        <input
+                                            type="text"
+                                            class="form-control"
+                                            id="direccion"
+                                            name="direccion"
+                                            placeholder="Calle, número exterior e interior">
+                                    </div>
+
+                                    <div class="col-12 col-md-4">
+                                        <label for="codigoPostal" class="form-label">
+                                            Código postal
+                                        </label>
+
+                                        <input
+                                            type="text"
+                                            class="form-control"
+                                            id="codigoPostal"
+                                            name="codigoPostal"
+                                            maxlength="5"
+                                            placeholder="C.P.">
+                                    </div>
 
                                 </div>
 
+                                <hr>
+
+                                <small class="text-secondary">
+                                    Los datos de entrega se utilizarán únicamente
+                                    para gestionar tu pedido.
+                                </small>
+
                             </div>
+                        </section>
 
-                        </div>
+                        <!-- MÉTODO DE PAGO -->
+                        <section class="card compra-card mb-4">
 
-                        <!-- OPCIÓN 2: TRANSFERENCIA -->
-                        <div class="col-12 col-md-4">
+                            <div class="card-body">
 
-                            <div class="card h-100">
+                                <h2 class="h5">Método de pago</h2>
 
-                                <div class="card-body">
+                                <p class="text-secondary">
+                                    Selecciona cómo deseas realizar tu pago.
+                                </p>
 
-                                    <div class="form-check">
+                                <div class="row g-3">
 
-                                        <input
-                                            type="radio"
-                                            class="form-check-input"
-                                            id="transferencia"
-                                            name="metodoPago"
-                                            value="transferencia">
+                                    <!-- TARJETA -->
+                                    <div class="col-12 col-md-4">
+                                        <div class="card metodo-pago h-100">
+                                            <div class="card-body">
 
-                                        <label for="transferencia" class="form-check-label">
+                                                <div class="form-check">
+                                                    <input
+                                                        type="radio"
+                                                        class="form-check-input"
+                                                        id="tarjeta"
+                                                        name="metodoPago"
+                                                        value="tarjeta"
+                                                        checked>
 
-                                            <i class="ti ti-building-bank"></i>
+                                                    <label for="tarjeta" class="form-check-label">
+                                                        <i class="ti ti-credit-card"></i>
+                                                        <strong>Tarjeta</strong>
+                                                    </label>
+                                                </div>
 
-                                            <strong>Transferencia</strong>
+                                                <small class="text-secondary">
+                                                    Crédito o débito
+                                                </small>
 
-                                        </label>
-
+                                            </div>
+                                        </div>
                                     </div>
 
-                                    <small class="text-secondary">
-                                        Datos al confirmar
-                                    </small>
+                                    <!-- TRANSFERENCIA -->
+                                    <div class="col-12 col-md-4">
+                                        <div class="card metodo-pago h-100">
+                                            <div class="card-body">
 
-                                </div>
+                                                <div class="form-check">
+                                                    <input
+                                                        type="radio"
+                                                        class="form-check-input"
+                                                        id="transferencia"
+                                                        name="metodoPago"
+                                                        value="transferencia">
 
-                            </div>
+                                                    <label for="transferencia" class="form-check-label">
+                                                        <i class="ti ti-building-bank"></i>
+                                                        <strong>Transferencia</strong>
+                                                    </label>
+                                                </div>
 
-                        </div>
+                                                <small class="text-secondary">
+                                                    Datos al confirmar
+                                                </small>
 
-                        <!-- OPCIÓN 3: OTRO MÉTODO -->
-                        <div class="col-12 col-md-4">
-
-                            <div class="card h-100">
-
-                                <div class="card-body">
-
-                                    <div class="form-check">
-
-                                        <input
-                                            type="radio"
-                                            class="form-check-input"
-                                            id="otroMetodo"
-                                            name="metodoPago"
-                                            value="otro">
-
-                                        <label for="otroMetodo" class="form-check-label">
-
-                                            <i class="ti ti-wallet"></i>
-
-                                            <strong>Otro método</strong>
-
-                                        </label>
-
+                                            </div>
+                                        </div>
                                     </div>
 
-                                    <small class="text-secondary">
-                                        Según disponibilidad
-                                    </small>
+                                    <!-- OTRO MÉTODO -->
+                                    <div class="col-12 col-md-4">
+                                        <div class="card metodo-pago h-100">
+                                            <div class="card-body">
+
+                                                <div class="form-check">
+                                                    <input
+                                                        type="radio"
+                                                        class="form-check-input"
+                                                        id="otroMetodo"
+                                                        name="metodoPago"
+                                                        value="otro">
+
+                                                    <label for="otroMetodo" class="form-check-label">
+                                                        <i class="ti ti-wallet"></i>
+                                                        <strong>Otro método</strong>
+                                                    </label>
+                                                </div>
+
+                                                <small class="text-secondary">
+                                                    Según disponibilidad
+                                                </small>
+
+                                            </div>
+                                        </div>
+                                    </div>
 
                                 </div>
-
                             </div>
+                        </section>
 
-                        </div>
+                    </form>
+                </div>
 
-                        </div> <!-- Fin de las opciones de pago -->
-
-                    </div> <!-- Fin de card-body -->
-
-                    </section> <!-- Fin de Método de pago -->
-
-                <!-- CIERRE DEL FORMULARIO -->
-                </form>
-
-                </div> <!-- Fin de la columna izquierda -->
-
-
-                <!-- COLUMNA DERECHA: RESUMEN DEL PEDIDO -->
+                <!-- COLUMNA DERECHA: RESUMEN -->
                 <div class="col-12 col-lg-4">
 
-                    <!-- SECCIÓN: RESUMEN DEL PEDIDO -->
-                    <section class="card">
+                    <section class="card compra-card resumen-card">
 
                         <div class="card-body">
 
-                            <!-- TÍTULO -->
                             <h2 class="h5">Resumen de tu pedido</h2>
 
                             <p class="text-secondary">
                                 Revisa los detalles antes de continuar.
                             </p>
 
-                            <!-- INFORMACIÓN DEL PRODUCTO -->
+                            <!-- PRODUCTO -->
                             <div class="row align-items-center mb-4">
 
-                                <!-- Imagen del producto -->
                                 <div class="col-3">
-
                                     <img
                                         src="https://placehold.co/100x100"
                                         class="img-fluid rounded"
                                         alt="Imagen del producto"
                                         id="imagenProducto">
-
                                 </div>
 
-                                <!-- Nombre y descripción -->
                                 <div class="col-6">
-
                                     <strong id="nombreProducto">
                                         Tu regalo personalizado
                                     </strong>
@@ -402,65 +361,44 @@
                                     <small id="cantidadProducto">
                                         Cantidad: 1
                                     </small>
-
                                 </div>
 
-                                <!-- Precio -->
                                 <div class="col-3 text-end">
-
-                                    <strong id="precioProducto">$ —</strong>
-
+                                    <strong id="precioProducto">$500.00</strong>
                                 </div>
 
                             </div>
 
                             <hr>
 
-                            <!-- SUBTOTAL -->
                             <div class="d-flex justify-content-between mb-2">
-
                                 <span>Subtotal</span>
-
-                                <span id="subtotal">$ —</span>
-
+                                <span id="subtotal">$500.00</span>
                             </div>
 
-                            <!-- ENVÍO -->
                             <div class="d-flex justify-content-between mb-2">
-
                                 <span>Envío</span>
-
                                 <span id="envio">Por calcular</span>
-
                             </div>
 
-                            <!-- DESCUENTO -->
                             <div class="d-flex justify-content-between mb-3">
-
                                 <span>Descuento</span>
-
-                                <span id="descuento">$ —</span>
-
+                                <span id="descuento">$0.00</span>
                             </div>
 
                             <hr>
 
-                            <!-- TOTAL -->
                             <div class="d-flex justify-content-between align-items-center">
-
                                 <strong class="h5">Total</strong>
-
-                                <strong class="h4" id="total">$ —</strong>
-
+                                <strong class="h4" id="total">$500.00</strong>
                             </div>
 
                             <small class="text-secondary">
                                 El total se actualizará con los datos del pedido.
                             </small>
 
-                            <!-- BOTÓN PARA CONTINUAR -->
-                            <div class="d-grid mt-4">  
-
+                            <!-- BOTÓN -->
+                            <div class="d-grid mt-4">
                                 <button
                                     type="submit"
                                     class="btn btn-success"
@@ -468,18 +406,15 @@
                                     form="formularioCompra">
 
                                     Continuar con la compra
-
                                     <i class="ti ti-arrow-right"></i>
 
                                 </button>
-
                             </div>
 
-                            <!-- AVISO DE SEGURIDAD -->
-                            <div class="mt-4">
+                            <!-- SEGURIDAD -->
+                            <div class="aviso-seguridad mt-4">
 
                                 <i class="ti ti-shield-check"></i>
-
                                 <strong>Compra protegida</strong>
 
                                 <p class="text-secondary mb-0">
@@ -490,30 +425,26 @@
 
                             <!-- VOLVER AL CARRITO -->
                             <div class="text-center mt-4">
-
-                                <a href="#" id="volverCarrito">
-                                    ← Volver al carrito
+                                <a href="carrito.html" id="volverCarrito">
+                                    <i class="ti ti-arrow-left"></i>
+                                    Volver al carrito
                                 </a>
-
                             </div>
 
                         </div>
-
                     </section>
-
                 </div>
 
-                </div> <!-- Fin de la fila -->
-
-            </div> <!-- Fin del contenedor principal -->
-
+            </div>
+        </div>
     </main>
 
-    <!-- FOOTER -->
-
+    <!-- PIE DE PÁGINA -->
     <footer>
+
         <div class="footer-marca">
             <span class="marca">Bip Bip Papel</span>
+
             <div class="redes">
                 <a href="#" aria-label="Instagram"><i class="ti ti-brand-instagram"></i></a>
                 <a href="#" aria-label="LinkedIn"><i class="ti ti-brand-linkedin"></i></a>
@@ -531,8 +462,8 @@
 
         <div class="footer-columna">
             <h3>Acerca de</h3>
-            <a href="#">Contactos</a>
-            <a href="#">Sobre nosotros</a>
+            <a href="contacto.html">Contactos</a>
+            <a href="acercade.html">Sobre nosotros</a>
             <a href="#">FAQ</a>
             <a href="#">Nuestro equipo</a>
             <a href="#">Términos de servicio</a>
@@ -551,7 +482,14 @@
             <a href="#"><i class="ti ti-brand-apple"></i> Apple Store</a>
             <a href="#"><i class="ti ti-device-desktop"></i> Desktop</a>
         </div>
+
     </footer>
-<script src="../js/formularioProcderCompra.js"></script>
+
+    <!-- Bootstrap JavaScript -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Validaciones de compra -->
+    <script src="../js/formularioProcederCompra.js"></script>
+
 </body>
 </html>
