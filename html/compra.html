@@ -8,6 +8,7 @@
     <!-- Iconos para el footer (redes sociales y apps) -->
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@3.19.0/dist/tabler-icons.min.css">
     <link rel="stylesheet" href="../styles.css">
+    <link rel="stylesheet" href="../css/compra.css">
 </head>
 <body>
     <header>Envíos a todo México &nbsp;|&nbsp; Compra mínima de $500 MXN</header>
@@ -32,7 +33,162 @@
     </nav>
 
     <main>
-        <h1>Página de proceder a la compra</h1>
+        <!-- Título -->
+        <section class="checkout-titulo">
+            <h1>Finaliza tu compra</h1>
+            <p>Ya casi está listo. Completa tus datos para preparar tu pedido.</p>
+        </section>
+
+        <!-- Pasos -->
+        <ol class="pasos">
+            <li class="paso completo">
+                <span class="paso-numero"><i class="ti ti-check"></i></span>
+                <span class="paso-texto">Carrito</span>
+            </li>
+            <li class="paso-linea" aria-hidden="true"></li>
+            <li class="paso activo">
+                <span class="paso-numero">2</span>
+                <span class="paso-texto">Entrega y pago</span>
+            </li>
+            <li class="paso-linea" aria-hidden="true"></li>
+            <li class="paso">
+                <span class="paso-numero">3</span>
+                <span class="paso-texto">Confirmación</span>
+            </li>
+        </ol>
+
+        <div class="checkout">
+
+            <!-- Columna izquierda -->
+            <div class="checkout-izquierda">
+
+                <!-- Datos de entrega -->
+                <section class="tarjeta">
+                    <div class="tarjeta-encabezado">
+                        <i class="ti ti-truck-delivery"></i>
+                        <div>
+                            <h2>Datos de entrega</h2>
+                            <p>¿Dónde te hacemos llegar tu pedido?</p>
+                        </div>
+                    </div>
+
+                    <form id="formularioEntrega" class="campos">
+                        <div class="campo">
+                            <label for="nombre">Nombre completo</label>
+                            <input type="text" id="nombre" placeholder="Escribe tu nombre">
+                        </div>
+
+                        <div class="campo">
+                            <label for="telefono">Teléfono</label>
+                            <input type="tel" id="telefono" placeholder="10 dígitos">
+                        </div>
+
+                        <div class="campo completo">
+                            <label for="correo">Correo electrónico</label>
+                            <input type="email" id="correo" placeholder="correo@ejemplo.com">
+                        </div>
+
+                        <div class="fila-direccion">
+                            <div class="campo">
+                                <label for="calle">Calle y número</label>
+                                <input type="text" id="calle" placeholder="Calle, número exterior e interior">
+                            </div>
+
+                            <div class="campo">
+                                <label for="cp">Código postal</label>
+                                <input type="text" id="cp" placeholder="C.P.">
+                            </div>
+                        </div>
+                    </form>
+
+                    <p class="tarjeta-nota">Los datos de entrega se utilizarán únicamente para gestionar tu pedido.</p>
+                </section>
+
+                <!-- Método de pago -->
+                <section class="tarjeta">
+                    <div class="tarjeta-encabezado">
+                        <i class="ti ti-credit-card"></i>
+                        <div>
+                            <h2>Método de pago</h2>
+                        </div>
+                    </div>
+
+                    <p class="instruccion">Selecciona cómo deseas realizar tu pago.</p>
+
+                    <div class="metodos">
+                        <label class="metodo">
+                            <input type="radio" name="metodoPago" value="tarjeta" checked>
+                            <div>
+                                <strong>Tarjeta</strong>
+                                <span>Crédito o débito</span>
+                            </div>
+                        </label>
+
+                        <label class="metodo">
+                            <input type="radio" name="metodoPago" value="transferencia">
+                            <div>
+                                <strong>Transferencia</strong>
+                                <span>Datos al confirmar</span>
+                            </div>
+                        </label>
+
+                        <label class="metodo">
+                            <input type="radio" name="metodoPago" value="otro">
+                            <div>
+                                <strong>Otro método</strong>
+                                <span>Según disponibilidad</span>
+                            </div>
+                        </label>
+                    </div>
+                </section>
+            </div>
+
+            <!-- Columna derecha: resumen -->
+            <aside class="tarjeta resumen">
+                <h2>Resumen de tu pedido</h2>
+                <p>Revisa los detalles antes de continuar.</p>
+
+                <div class="resumen-producto">
+                    <div class="miniatura">
+                        <!-- Cuando tengas la foto: <img src="../assets/img/productos/regalo.jpg" alt="Tu regalo personalizado"> -->
+                        <i class="ti ti-gift"></i>
+                    </div>
+                    <div class="producto-detalle">
+                        <div class="fila">
+                            <span>Tu regalo personalizado</span>
+                            <span>$ —</span>
+                        </div>
+                        <p>Detalle del producto</p>
+                        <p>Cantidad: 1</p>
+                    </div>
+                </div>
+
+                <div class="resumen-costos">
+                    <div class="fila"><span>Subtotal</span><span>$ —</span></div>
+                    <div class="fila"><span>Envío</span><span>Por calcular</span></div>
+                    <div class="fila"><span>Descuento</span><span>$ —</span></div>
+                </div>
+
+                <div class="resumen-total">
+                    <div class="fila"><span>Total</span><span>$ —</span></div>
+                    <p>El total se actualizará con los datos del pedido.</p>
+                </div>
+
+                <button type="submit" form="formularioEntrega" class="btn-continuar">
+                    Continuar con la compra <i class="ti ti-arrow-right"></i>
+                </button>
+
+                <div class="protegida">
+                    <i class="ti ti-shield-check"></i>
+                    <div>
+                        <strong>Compra protegida</strong>
+                        <span>Tus datos se manejan de forma segura.</span>
+                    </div>
+                </div>
+
+                <a href="#" class="volver"><i class="ti ti-arrow-left"></i> Volver al carrito</a>
+            </aside>
+        </div>
     </main>
 
     <footer>
