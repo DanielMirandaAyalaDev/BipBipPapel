@@ -3,25 +3,28 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Bip Bip Papel</title>
+    <title>Vista del administrador | Bip Bip Papel</title>
 
     <!-- Iconos para el footer (redes sociales y apps) -->
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@3.19.0/dist/tabler-icons.min.css">
     <link rel="stylesheet" href="../styles.css">
+    <link rel="stylesheet" href="../css/administrador.css">
+    <script src="../js/administrador.js" defer></script> 
 </head>
 <body>
     <header>Envíos a todo México &nbsp;|&nbsp; Compra mínima de $500 MXN</header>
 
     <nav>
-        <a href="#" id="logo_name">
-            <img src="../assets/img/logotipos/logo_transparente.png" alt="Logo Bip Bip Papel" width="100">
+        <a href="../index.html" id="logo_name">
+            <img src="../assets/img/logotipos/logo_transparente.png" alt="Logo Bip Bip Papel" width="80">
+            <span>BIP BIP PAPEL</span>
         </a>
 
         <ul id="navegacion">
-            <li><a href="#">Inicio</a></li>
-            <li><a href="#">Tienda</a></li>
-            <li><a href="#">Nosotros</a></li>
-            <li><a href="#">Contacto</a></li>
+            <li><a href="../index.html">Inicio</a></li>
+            <li><a href="productos.html">Tienda</a></li>
+            <li><a href="acercade.html">Nosotros</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
         </ul>
 
         <div id="dibujitos">
@@ -31,8 +34,51 @@
         </div>
     </nav>
 
-    <main>
-        <h1>Página del Administrador</h1>
+    <main class="panel">
+        <div class="intro">
+            <div><h1>Vista del administrador</h1>
+                <p>Todo lo que necesitas para gestionar tu papelería.</p>
+                <small>Datos de ejemplo · Importes en MXN</small></div>
+            <div class="controles">
+                <select id="semana" aria-label="Semana del reporte">
+                    <option value="0">5–11 nov 2026</option>
+                    <option value="1">29 oct–4 nov 2026</option>
+                </select>
+                <button id="exportar">Exportar reporte</button>
+            </div>
+        </div>
+        <section class="metricas" id="metricas" aria-label="Resumen de la tienda"></section>
+        <div class="analisis">
+            <section><h2>Ventas de la semana</h2><p id="periodo"></p>
+                <ol id="grafica" aria-label="Ventas diarias en pesos"></ol></section>
+            <section><h2>Seguimiento de envíos</h2><p>Del pedido a su destino, sin perder detalle.</p>
+                <ul id="envios"></ul></section>
+        </div>
+        <div class="detalle">
+            <section><div class="titulo"><h2>Productos e inventario</h2><button data-abrir="producto">+ Agregar</button></div>
+                <p>Los más vendidos y su disponibilidad</p>
+                <div class="tabla"><table><thead><tr><th>Producto</th><th>Categoría</th><th>Ventas</th><th>Stock</th><th>Estado</th></tr></thead><tbody id="inventario"></tbody></table></div></section>
+            <section><h2>Pedidos recientes</h2><p>Últimos movimientos de tu tienda</p><ul id="pedidos"></ul></section>
+            <section><div class="titulo"><h2>Administradores</h2><button data-abrir="invitacion">+ Invitar</button></div>
+                <p>Controla quién entra y qué puede gestionar.</p><ul id="equipo"></ul></section>
+        </div>
+        <output id="aviso" role="status"></output>
+        <dialog id="producto" aria-labelledby="titulo-producto">
+            <form><h2 id="titulo-producto">Agregar producto</h2>
+                <label>Nombre<input name="nombre" required maxlength="60"></label>
+                <label>Categoría<input name="categoria" required maxlength="40"></label>
+                <label>Stock inicial<input type="number" name="stock" required min="0" max="99999" step="1"></label>
+                <div class="controles"><button type="button" data-cerrar>Cancelar</button><button>Guardar producto</button></div>
+            </form>
+        </dialog>
+        <dialog id="invitacion" aria-labelledby="titulo-invitar">
+            <form><h2 id="titulo-invitar">Invitar administrador</h2><p>La invitación de prueba se guarda en este navegador.</p>
+                <label>Nombre<input name="nombre" required maxlength="60"></label>
+                <label>Correo electrónico<input type="email" name="correo" required maxlength="200"></label>
+                <label>Rol<select name="rol"><option>Operaciones</option><option>Catálogo</option></select></label>
+                <div class="controles"><button type="button" data-cerrar>Cancelar</button><button>Registrar invitación</button></div>
+            </form>
+        </dialog>
     </main>
 
     <footer>
