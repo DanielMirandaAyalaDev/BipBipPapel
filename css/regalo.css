@@ -140,6 +140,7 @@ main > section:first-child img {
 }
 
 
+
 /* ==========================================
    INDICADOR DE LOS TRES PASOS
    ========================================== */
@@ -985,3 +986,28 @@ main > section:nth-child(3) {
 #lista-productos > .row {
     border-color: #DDDCD2 !important;
 }
+
+
+/* Imagen del banner principal */
+main > section:first-child .img-regalo-banner {
+    width: 85% !important;
+    max-width: 430px;
+    height: 230px !important;
+    max-height: none !important;
+    object-fit: contain;
+    object-position: center;
+    margin-left: auto;
+    transform: none;
+}
+
+/* Adaptación para tablets y celulares */
+@media (max-width: 768px) {
+    main > section:first-child .img-regalo-banner {
+        width: 100% !important;
+        max-width: 100%;
+        height: 240px !important;
+        object-fit: contain;
+        margin: auto;
+    }
+}
+
