@@ -1,7 +1,16 @@
-// Función para mostrar mensajes en pantalla
 document.addEventListener('DOMContentLoaded', function () {
 
+    // Solo para pruebas locales. Estas cuentas son visibles en el navegador.
+    const usuariosPrueba = [
+        { correo: "admin@bbp.com", password: "Admin123", rol: "admin" },
+        { correo: "cliente@bbp.com", password: "Cliente123", rol: "cliente" }
+    ];
+
     const formulario = document.querySelector("#formularioLogin");
+
+    window.addEventListener("pageshow", () => {
+        formulario.querySelector('button[type="submit"]').disabled = false;
+    });
 
     formulario.addEventListener("submit", function (e) {
 
@@ -9,7 +18,7 @@ document.addEventListener('DOMContentLoaded', function () {
 
         // Obtener los datos del formulario
         const email = document.querySelector("#IniciarSesion").value.trim();
-        const password = document.querySelector("#passwordLogin").value.trim();
+        const password = document.querySelector("#passwordLogin").value;
 
         // Llamar a la función de validación
         validarLogin(email, password);
@@ -69,18 +78,34 @@ document.addEventListener('DOMContentLoaded', function () {
 
         }
 
-        // Si las validaciones son correctas
-        mostrarAlerta("Inicio de sesión validado correctamente.", "info");
+        // Buscar una cuenta que coincida con ambos datos.
+        const usuario = usuariosPrueba.find(cuenta =>
+            cuenta.correo === email.toLowerCase() && cuenta.password === password
+        );
 
+        if (!usuario) {
+            mostrarAlerta("Correo o contraseña incorrectos.", "error");
+            return;
+        }
+
+        // El archivo sesion.js se comparte entre todas las páginas.
+        try {
+            window.sesionBBP.iniciar(usuario.rol, document.querySelector("#acordarme").checked);
+        } catch (error) {
+            mostrarAlerta("Revisa que sesion.js esté cargado y el almacenamiento esté habilitado.", "error");
+            return;
+        }
+
+        // Las dos páginas están en la misma carpeta que login.html.
+        const destino = usuario.rol === "admin"
+            ? "./Administrador.html"
+            : "./productos.html";
+
+        mostrarAlerta("Inicio de sesión correcto.", "info");
+        formulario.querySelector('button[type="submit"]').disabled = true;
         formulario.reset();
-
-        // Espera 1.5 segundos para que se vea la alerta y luego va al inicio
-        setTimeout(function () {
-            window.location.href = "../index.html";
-        }, 1500);
-
+        setTimeout(() => { window.location.href = destino; }, 1500);
     }
-
 
     // Función para mostrar mensajes
     function mostrarAlerta(mensaje, tipo) {
